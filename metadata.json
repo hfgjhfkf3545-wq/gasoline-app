@@ -1,0 +1,7 @@
+{
+  "name": "Gasoline - Smart Gas Ecosystem",
+  "description": "Premium intelligent platform for gas delivery and smart sensor monitoring.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
